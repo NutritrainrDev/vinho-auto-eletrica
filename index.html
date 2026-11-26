@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Vinho Auto Elétrica | Auto elétrica em Campo Grande, Rio</title>
-<meta name="description" content="Vinho Auto Elétrica: bateria, motor de partida, painel e parte elétrica do carro na Estrada do Guandu do Sapé, Campo Grande, Zona Oeste do Rio. Nota 4,7 em 40 avaliações no Google. (21) 96476-0835.">
+<meta name="description" content="Vinho Auto Elétrica: arranque, alternador, injeção e elétrica em geral, para linhas leves e pesadas, na Estrada do Guandu do Sapé, Campo Grande, Zona Oeste do Rio. Nota 4,7 em 40 avaliações no Google. (21) 96476-0835.">
 <link rel="canonical" href="https://nutritrainrdev.github.io/vinho-auto-eletrica/">
 <meta name="theme-color" content="#25282b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Vinho Auto Elétrica">
 <meta property="og:title" content="Vinho Auto Elétrica | Campo Grande, Rio">
-<meta property="og:description" content="Bateria, motor de partida, painel e parte elétrica do carro, com teste antes da troca de peça. 4,7 no Google em 40 avaliações.">
+<meta property="og:description" content="Arranque, alternador, injeção e elétrica em geral, para linhas leves e pesadas, com teste antes da troca de peça. 4,7 no Google em 40 avaliações.">
 <meta property="og:url" content="https://nutritrainrdev.github.io/vinho-auto-eletrica/">
 <meta property="og:image" content="https://nutritrainrdev.github.io/vinho-auto-eletrica/assets/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -32,6 +32,7 @@
   "name": "Vinho Auto Elétrica",
   "url": "https://nutritrainrdev.github.io/vinho-auto-eletrica/",
   "image": "https://nutritrainrdev.github.io/vinho-auto-eletrica/assets/img/og.jpg",
+  "logo": "https://nutritrainrdev.github.io/vinho-auto-eletrica/assets/img/logo.png",
   "telephone": "+55 21 96476-0835",
   "address": {
     "@type": "PostalAddress",
@@ -45,15 +46,15 @@
   "areaServed": "Campo Grande, Rio de Janeiro",
   "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "40", "bestRating": "5" },
   "makesOffer": [
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Bateria e motor de partida" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Painel e instrumentos" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Diagnóstico elétrico" } }
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Motor de arranque e alternador" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Injeção" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Elétrica em geral e painel" } }
   ]
 }
 </script>
 <style>
 :root{
-  --vinho:#7a1d3a; --vinho-hover:#5f1229; --vinho-tint:#f6e9ed;
+  --red:#e31b23; --red-hover:#b9141b; --red-tint:#fdeced;
   --ink:#25282b; --ink-2:#3d4043; --body:#55595d; --mute:#bebebe;
   --canvas:#fff; --soft:#f2f2f2; --on-dark:#fff; --on-dark-2:#c9cbcd;
   --step-small:clamp(.875rem,.86rem + .05vw,.9375rem);
@@ -76,18 +77,18 @@ a{color:inherit}
 h1,h2,h3,p,ul,figure,blockquote,dl,dd,fieldset{margin:0}
 h1,h2{font-weight:800;text-transform:uppercase;line-height:.92;letter-spacing:-.015em;text-wrap:balance}
 h3{font-weight:600;line-height:1.15;letter-spacing:-.01em}
-:focus-visible{outline:3px solid #e0a3b5;outline-offset:3px}
+:focus-visible{outline:3px solid #ff9ca1;outline-offset:3px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.skip{position:absolute;left:16px;top:-80px;background:var(--vinho);color:#fff;padding:10px 14px;z-index:60;text-decoration:none;border-radius:var(--r)}
+.skip{position:absolute;left:16px;top:-80px;background:var(--red);color:#fff;padding:10px 14px;z-index:60;text-decoration:none;border-radius:var(--r)}
 .skip:focus{top:12px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--m)}
 .lead{font-weight:300;font-size:var(--step-lead);line-height:1.35}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:60px;border:2px solid var(--vinho);background:var(--vinho);color:#fff;font:600 var(--step-body)/1 var(--font);text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .25s var(--ease),border-color .25s var(--ease),transform .2s var(--ease)}
-.btn:hover{background:var(--vinho-hover);border-color:var(--vinho-hover)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:60px;border:2px solid var(--red);background:var(--red);color:#fff;font:600 var(--step-body)/1 var(--font);text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .25s var(--ease),border-color .25s var(--ease),transform .2s var(--ease)}
+.btn:hover{background:var(--red-hover);border-color:var(--red-hover)}
 .btn:active{transform:scale(.97)}
-.btn.line{background:transparent;color:var(--vinho)}
-.btn.line:hover{background:var(--vinho-tint)}
+.btn.line{background:transparent;color:var(--red)}
+.btn.line:hover{background:var(--red-tint)}
 .btn.light{background:transparent;border-color:#fff;color:#fff}
 .btn.light:hover{background:rgba(255,255,255,.12)}
 .btn.sm{min-height:38px;padding:0 18px;font-size:var(--step-small)}
@@ -95,9 +96,8 @@ h3{font-weight:600;line-height:1.15;letter-spacing:-.01em}
 /* ---------- nav ---------- */
 .nav{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:60px}
-.wm{display:flex;align-items:center;gap:12px;font-weight:800;text-transform:uppercase;letter-spacing:.01em;font-size:1rem;text-decoration:none}
-.wm img{width:30px;height:30px;border-radius:7px}
-.wm span{font-weight:300}
+.wm{display:flex;align-items:center;text-decoration:none}
+.wm img{width:auto;height:40px}
 .nav ul{list-style:none;padding:0;display:flex;align-items:center;gap:30px;font-size:var(--step-small)}
 .nav ul a{text-decoration:none;color:var(--on-dark-2);transition:color .2s}
 .nav ul a:hover{color:#fff}
@@ -123,18 +123,18 @@ h3{font-weight:600;line-height:1.15;letter-spacing:-.01em}
 /* ---------- facts ---------- */
 .facts{padding:clamp(56px,7vw,96px) 0}
 .facts ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
-.facts li{border-left:3px solid var(--vinho);padding-left:18px}
+.facts li{border-left:3px solid var(--red);padding-left:18px}
 .facts b{display:block;font-size:clamp(2rem,1.2rem + 2vw,3rem);font-weight:800;line-height:1;text-transform:uppercase;letter-spacing:-.01em}
 .facts span{display:block;margin-top:10px;color:var(--body)}
 
 /* ---------- test band ---------- */
-.test{background:var(--vinho);color:#fff;overflow:hidden}
+.test{background:var(--red);color:#fff;overflow:hidden}
 .test .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
 .test .tx{padding:clamp(64px,9vw,128px) clamp(24px,5vw,72px) clamp(64px,9vw,128px) 0;align-self:center}
 .test h2{font-size:var(--step-h2)}
 .test .lead{margin-top:28px;max-width:36ch}
 .test p + p{margin-top:16px}
-.test .small{color:#f1d9e0;max-width:40ch}
+.test .small{color:#fff;max-width:40ch}
 .test .ph{position:relative;overflow:hidden;min-height:420px;margin-right:calc(min(0px,(var(--max) - 100vw) / 2) - var(--m))}
 .ph img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
 
@@ -164,7 +164,7 @@ h3{font-weight:600;line-height:1.15;letter-spacing:-.01em}
 .opt span{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:1.5px solid rgba(255,255,255,.4);border-radius:60px;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s;user-select:none}
 .opt span:hover{border-color:#fff}
 .opt input:checked + span{background:#fff;border-color:#fff;color:var(--ink);font-weight:600}
-.opt input:focus-visible + span{outline:3px solid #e0a3b5;outline-offset:3px}
+.opt input:focus-visible + span{outline:3px solid #ff9ca1;outline-offset:3px}
 .car{display:block;margin-top:28px;font-weight:600}
 .car input{display:block;width:100%;margin-top:10px;min-height:52px;padding:0 16px;border:1.5px solid rgba(255,255,255,.4);border-radius:var(--r);background:transparent;color:#fff;font:400 var(--step-body) var(--font)}
 .car input::placeholder{color:#9a9da0}
@@ -179,7 +179,7 @@ h3{font-weight:600;line-height:1.15;letter-spacing:-.01em}
 .rev h2{font-size:var(--step-h2)}
 .rev .intro{margin-top:20px;color:var(--body);max-width:44ch}
 .rev-grid{margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:20px;align-items:start}
-.rev blockquote{background:#fff;border-radius:var(--r);padding:32px 30px;display:flex;flex-direction:column;gap:24px;border-top:4px solid var(--vinho)}
+.rev blockquote{background:#fff;border-radius:var(--r);padding:32px 30px;display:flex;flex-direction:column;gap:24px;border-top:4px solid var(--red)}
 .rev blockquote p{font-size:var(--step-lead);font-weight:300;line-height:1.4}
 .who{font-style:normal;font-size:var(--step-small);color:var(--body)}
 .who b{display:block;font-size:var(--step-body);font-weight:600;color:var(--ink)}
@@ -195,8 +195,11 @@ h3{font-weight:600;line-height:1.15;letter-spacing:-.01em}
 .hours dd{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
 .note{margin-top:14px;color:var(--body);font-size:var(--step-small);max-width:44ch}
 .visit .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.map{border-radius:var(--r);overflow:hidden;background:var(--soft);min-height:460px}
-.map iframe{width:100%;height:100%;min-height:460px;border:0}
+.side{display:grid;grid-template-rows:auto 1fr;gap:20px}
+.fach{border-radius:var(--r);overflow:hidden;aspect-ratio:16/10;position:relative}
+.fach img{position:absolute;inset:-5% 0;width:100%;height:110%;object-fit:cover;will-change:transform}
+.map{border-radius:var(--r);overflow:hidden;background:var(--soft);min-height:300px}
+.map iframe{width:100%;height:100%;min-height:300px;border:0}
 
 /* ---------- footer ---------- */
 .foot{background:var(--ink);color:var(--on-dark-2);padding:28px 0 32px;font-size:var(--step-small)}
@@ -232,7 +235,7 @@ h3{font-weight:600;line-height:1.15;letter-spacing:-.01em}
 @media (max-width:680px){
   .nav .wrap{height:56px}
   .facts b{font-size:1.75rem}
-  .wm{font-size:.875rem}
+  .wm img{height:34px}
   .hero{min-height:88svh}
   .hero video{object-position:68% 50%}
   .hero::after{background:linear-gradient(0deg,rgba(20,10,14,.92) 0%,rgba(20,10,14,.6) 55%,rgba(20,10,14,.25) 100%)} /* taste-skill-ignore: neutral scrim over the video */
@@ -256,7 +259,7 @@ h3{font-weight:600;line-height:1.15;letter-spacing:-.01em}
 
 <header class="nav">
   <div class="wrap">
-    <a class="wm" href="#topo" aria-label="Vinho Auto Elétrica, voltar ao topo"><img src="favicon.svg" width="30" height="30" alt="">Vinho <span>Auto Elétrica</span></a>
+    <a class="wm" href="#topo"><img src="assets/img/logo.png" width="209" height="88" alt="Vinho Auto Elétrica, voltar ao topo"></a>
     <nav aria-label="Principal">
       <ul>
         <li><a href="#servicos">Serviços</a></li>
@@ -280,7 +283,7 @@ h3{font-weight:600;line-height:1.15;letter-spacing:-.01em}
   <div class="wrap">
     <div class="txt" data-speed="-.06">
       <h1 id="t-hero"><span>Auto elétrica</span> <span class="sm">em Campo Grande</span></h1>
-      <p class="lead">Bateria, motor de partida, painel e a parte elétrica do carro. Com teste antes de trocar peça.</p>
+      <p class="lead">Arranque, alternador, injeção e elétrica em geral, para linhas leves e pesadas. Com teste antes de trocar peça.</p>
       <div class="cta">
         <a class="btn" href="https://wa.me/5521964760835?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20o%20meu%20carro." target="_blank" rel="noopener">Chamar no WhatsApp</a>
         <a class="btn light" href="tel:+5521964760835">Ligar (21) 96476-0835</a>
@@ -309,7 +312,7 @@ h3{font-weight:600;line-height:1.15;letter-spacing:-.01em}
       <p class="lead">Um cliente chegou achando que o problema era o motor de partida. Depois dos testes, era a bateria.</p>
       <p class="small">É assim que a Vinho trabalha: primeiro descobre o defeito, depois diz o que precisa trocar. Por isso “honesto” é a palavra que mais se repete nas avaliações.</p>
     </div>
-    <div class="ph"><img data-speed=".06" src="assets/img/oficina.webp" width="1376" height="768" loading="lazy" alt="Oficina com a porta de aço aberta numa estrada de Campo Grande no fim da tarde, um carro de capô levantado lá dentro e morros verdes ao fundo"></div>
+    <div class="ph"><img data-speed=".06" src="assets/img/fachada-servico.webp" width="1200" height="1600" loading="lazy" alt="Fachada da Vinho Auto Elétrica com o letreiro preto e vermelho e um carro preto de capô aberto na entrada"></div>
   </div>
 </section>
 
@@ -317,31 +320,31 @@ h3{font-weight:600;line-height:1.15;letter-spacing:-.01em}
   <div class="wrap">
     <div class="head rv">
       <h2 id="t-svc">Serviços</h2>
-      <p>Da bateria que descarrega ao ponteiro que não se mexe. Tudo que é elétrico no carro passa por aqui.</p>
+      <p>Auto elétrica e mecânica para linhas leves e pesadas, nacionais e importados: do carro de passeio à picape, ao caminhão e ao trator.</p>
     </div>
     <div class="cards">
       <article class="card rv">
         <div class="ph"><img data-speed=".05" src="assets/img/partida.webp" width="1376" height="768" loading="lazy" alt="Motor de partida usado sobre a bancada de aço da oficina, com um testador de bateria de garras vermelha e preta ao lado"></div>
         <div class="tx">
-          <h3>Bateria e partida</h3>
-          <p>Carro que não pega, partida fraca, bateria que descarrega. A bateria e o motor de partida são testados antes de qualquer troca.</p>
-          <ul class="chips"><li>Bateria</li><li>Motor de partida</li><li>Sistema de carga</li></ul>
+          <h3>Arranque e alternador</h3>
+          <p>Carro que não pega, partida fraca, bateria que descarrega. Bateria, arranque e alternador são testados antes de qualquer troca.</p>
+          <ul class="chips"><li>Motor de arranque</li><li>Alternador</li><li>Bateria</li></ul>
         </div>
       </article>
       <article class="card rv">
         <div class="ph"><img data-speed=".05" src="assets/img/painel.webp" width="1376" height="768" loading="lazy" alt="Painel de instrumentos de um carro fora do lugar, na bancada, com velocímetro e marcador de combustível acesos e fios atrás"></div>
         <div class="tx">
-          <h3>Painel</h3>
-          <p>Velocímetro que não marca, ponteiro do combustível parado, luz acesa sem motivo.</p>
-          <ul class="chips"><li>Velocímetro</li><li>Marcador de combustível</li><li>Luzes do painel</li></ul>
+          <h3>Painel e elétrica em geral</h3>
+          <p>Velocímetro que não marca, ponteiro do combustível parado, luz acesa sem motivo, fiação e fusíveis.</p>
+          <ul class="chips"><li>Velocímetro</li><li>Marcador de combustível</li><li>Fiação</li></ul>
         </div>
       </article>
       <article class="card rv">
-        <div class="ph"><img data-speed=".05" src="assets/img/fusivel.webp" width="1376" height="768" loading="lazy" alt="Mão de luva testando a caixa de fusíveis do motor com uma caneta de teste, ao lado de uma lâmpada de oficina"></div>
+        <div class="ph"><img data-speed=".05" src="assets/img/fusivel.webp" width="1376" height="768" loading="lazy" alt="Mão de luva testando o motor com uma caneta de teste, ao lado de uma lâmpada de oficina"></div>
         <div class="tx">
-          <h3>Diagnóstico elétrico</h3>
-          <p>Fiação, fusíveis e os defeitos que aparecem num dia e somem no outro.</p>
-          <ul class="chips"><li>Fiação</li><li>Fusíveis</li><li>Testes</li></ul>
+          <h3>Injeção</h3>
+          <p>Falhas da injeção e os defeitos que aparecem num dia e somem no outro, achados com teste.</p>
+          <ul class="chips"><li>Injeção</li><li>Testes</li><li>Mecânica</li></ul>
         </div>
       </article>
     </div>
@@ -415,8 +418,11 @@ h3{font-weight:600;line-height:1.15;letter-spacing:-.01em}
         <a class="btn line" href="tel:+5521964760835">Ligar (21) 96476-0835</a>
       </div>
     </div>
+    <div class="side">
+    <div class="fach rv"><img data-speed=".05" src="assets/img/fachada.webp" width="1200" height="1000" loading="lazy" alt="Fachada da oficina com o letreiro Vinho Auto Elétrica: linhas leves e pesadas, auto elétrica e mecânica, nacionais e importados"></div>
     <div class="map rv">
       <iframe title="Mapa da Vinho Auto Elétrica na Estrada do Guandu do Sapé, em Campo Grande" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=-22.8784375,-43.5630625&amp;z=16&amp;output=embed"></iframe>
+    </div>
     </div>
   </div>
 </section>
